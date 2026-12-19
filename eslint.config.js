@@ -1,16 +1,11 @@
 // @ts-check
 import antfu from "@antfu/eslint-config";
 import eslintConfigPrettier from "eslint-config-prettier";
-import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
 
 export default antfu(
 	{
-		// Or customize the stylistic rules
-		stylistic: {
-			indent: 2, // 4, or 'tab'
-			quotes: "double", // or 'double'
-			semi: true, // or 'always'
-		},
+		// 统一由 Oxfmt 排版，ESLint 保留代码检查。
+		stylistic: false,
 
 		// TypeScript and Vue are auto-detected, you can also explicitly enable them:
 		/**
@@ -21,7 +16,7 @@ export default antfu(
 			parserOptions: {
 				project: "tsconfig.json",
 				sourceType: "module",
-				tsconfigRootDir: __dirname,
+				tsconfigRootDir: import.meta.dirname,
 			},
 		},
 
@@ -47,27 +42,8 @@ export default antfu(
 			// ...globs
 		],
 
-		/**
-		 * @see https://juejin.cn/post/7338074027281104936
-		 */
-		formatters: {
-			/**
-			 * Format CSS, LESS, SCSS files, also the `<style>` blocks in Vue
-			 * By default uses Prettier
-			 */
-			css: true,
-			/**
-			 * Format HTML files
-			 * By default uses Prettier
-			 */
-			html: true,
-			/**
-			 * Format Markdown files
-			 * Supports Prettier and dprint
-			 * By default uses Prettier
-			 */
-			markdown: "prettier",
-		},
+		// CSS / HTML / Markdown 排版交给 Oxfmt 与 rumdl，避免 ESLint 再走 Prettier。
+		formatters: false,
 	},
 
 	{
@@ -78,24 +54,5 @@ export default antfu(
 		},
 	},
 
-	{
-		rules: {
-			"prettier/prettier": [
-				"error",
-				{
-					usePrettierrc: true,
-					singleQuote: false,
-					printWidth: 120,
-					semi: true,
-					jsxSingleQuote: true,
-					useTabs: true,
-					tabWidth: 2,
-					endOfLine: "auto",
-				},
-			],
-		},
-	},
-
 	eslintConfigPrettier,
-	eslintPluginPrettierRecommended,
 );

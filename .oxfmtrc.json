@@ -1,0 +1,38 @@
+{
+	"printWidth": 120,
+	"useTabs": true,
+	"tabWidth": 2,
+	"singleQuote": false,
+	"jsxSingleQuote": true,
+	"semi": true,
+	"proseWrap": "preserve",
+	"sortPackageJson": { "sortScripts": false },
+	"endOfLine": "lf",
+	"ignorePatterns": [
+		"pnpm-lock.yaml",
+		"**/dist/**",
+		"**/node_modules/**",
+		"**/coverage/**",
+		"**/.vite/**",
+		"auto-imports.d.ts",
+		"typed-router.d.ts",
+		"components.d.ts",
+		"components-instance.d.ts",
+		"components-*.ts"
+	],
+	"insertFinalNewline": true,
+	"overrides": [
+		{
+			"files": ["**/*.md", "**/*.markdown"],
+			"options": {
+				"embeddedLanguageFormatting": "off"
+			}
+		},
+		{
+			"files": [".vscode/*.json"],
+			"options": {
+				"trailingComma": "none"
+			}
+		}
+	]
+}

@@ -2,8 +2,10 @@
 	"recommendations": [
 		// vue3的 .vue SFCs 的 LSP 语言支持服务
 		"Vue.volar",
-		// 使用 prettier 实现格式化
-		"esbenp.prettier-vscode",
+		// 使用 Oxc 实现格式化
+		"oxc.oxc-vscode",
+		// 使用 rumdl 处理 Markdown 中英数字间距
+		"rvben.rumdl",
 		// 使用 eslint 实现代码检查
 		"dbaeumer.vscode-eslint",
 		// 使用 gitlens 插件 实现git代码管理
@@ -23,6 +25,7 @@
 	],
 	"unwantedRecommendations": [
 		// 不使用该插件 该插件事实上被官方弃用了
-		"Vue.vscode-typescript-vue-plugin"
+		"Vue.vscode-typescript-vue-plugin",
+		"esbenp.prettier-vscode"
 	]
 }

@@ -12,48 +12,57 @@
 	// Enable the ESlint flat config support
 	// (remove this if your ESLint extension above v3.0.5)
 	"eslint.experimental.useFlatConfig": true,
+	"files.eol": "\n",
+	"prettier.enable": false,
+	"editor.defaultFormatter": "oxc.oxc-vscode",
+	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "file",
+	"oxc.enable.oxfmt": true,
+	"oxc.enable.oxlint": false,
+	"rumdl.enable": true,
+	"rumdl.lint.run": "onSave",
+	"rumdl.fixOnSave": false,
 	"[vue]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[scss]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[markdown]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[skill]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[html]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[json]": {
-		"editor.defaultFormatter": "vscode.json-language-features"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[typescript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[javascript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode",
+		"editor.defaultFormatter": "oxc.oxc-vscode",
 		"editor.quickSuggestions": {
 			"other": "on",
 			"comments": "on",
 			"strings": "on"
 		}
 	},
-	// 在项目内，我们指定格式化工具默认为 prettier
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	// Disable the default formatter, use eslint instead
-	// 与antfu不同的是，我们使用prettier作为格式化工具。
-	"prettier.enable": true,
-	"editor.formatOnSave": true,
+	// ESLint 只承担代码检查，格式化由 Oxc 处理
 	// "editor.defaultFormatter": "dbaeumer.vscode-eslint",
 	// Auto fix
 	"editor.codeActionsOnSave": {
 		"source.fixAll.eslint": "explicit",
+		"source.fixAll.rumdl": "explicit",
 		"source.organizeImports": "never"
 	},
-	/** 
+	/**
     - https://www.cnblogs.com/sq800/p/17484485.html
   */
-	"eslint.format.enable": true,
+	"eslint.format.enable": false,
 	"eslint.workingDirectories": [
 		{
 			"mode": "auto"
@@ -120,18 +129,17 @@
 		"graphql",
 		"astro"
 	],
-	"cSpell.words": [
-		"bbsname",
-		"xactual",
-		"xbuilding",
-		"xdescription"
-	],
+	"cSpell.words": ["bbsname", "xactual", "xbuilding", "xdescription"],
 	/** 为全局类型导入的智能跳转提供配置 */
 	"editor.gotoLocation.multipleDefinitions": "goto",
 	/** 启用文件嵌套折叠功能 */
 	"explorer.fileNesting.enabled": true,
 	/** 折叠 AI大模型记忆文件 */
 	"explorer.fileNesting.patterns": {
-		"CLAUDE.md": "GEMINI.md,AGENTS.md"
+		"CLAUDE.md": "GEMINI.md,AGENTS.md",
+		"package.json": ".oxfmtrc.json,.rumdl.toml"
+	},
+	"files.associations": {
+		".vscode/extensions.json": "jsonc"
 	}
 }
