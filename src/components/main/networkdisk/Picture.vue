@@ -68,12 +68,10 @@
 </template>
 
 <script setup lang="ts">
-import { MostlyCloudy,  Search } from "@element-plus/icons-vue";
+import { MostlyCloudy, Search } from "@element-plus/icons-vue";
 import { ref, onMounted } from "vue";
-import {
-	companynetdiskfolderquery,
-} from "@/apis/networkdisk/index.js";
-import { ElIcon, ElMessage, ElTable,  ElUpload } from "element-plus";
+import { companynetdiskfolderquery } from "@/apis/networkdisk/index.js";
+import { ElIcon, ElMessage, ElTable, ElUpload } from "element-plus";
 
 interface User {
 	folder_xid: string;

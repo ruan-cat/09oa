@@ -1,16 +1,12 @@
 {
 	"compilerOptions": {
-    // === 2026-09-05 tsserver memory downgrade (PLAN v2 Task D Batch 3) ===
-    "incremental": true,
-    "tsBuildInfoFile": "./node_modules/.cache/tsconfig.app.tsbuildinfo",
+		// === 2026-09-05 tsserver memory downgrade (PLAN v2 Task D Batch 3) ===
+		"incremental": true,
+		"tsBuildInfoFile": "./node_modules/.cache/tsconfig.app.tsbuildinfo",
 		"target": "ES2020",
 		"useDefineForClassFields": true,
 		"module": "ESNext",
-		"lib": [
-			"ES2020",
-			"DOM",
-			"DOM.Iterable"
-		],
+		"lib": ["ES2020", "DOM", "DOM.Iterable"],
 		"skipLibCheck": true,
 		/* Bundler mode */
 		"moduleResolution": "bundler",
@@ -34,42 +30,22 @@
 		"allowJs": true,
 		"baseUrl": ".",
 		"paths": {
-			"@/*": [
-				"src/*"
-			],
-			"components/*": [
-				"src/components/*"
-			],
-			"types/*": [
-				"src/types/*"
-			],
-			"views/*": [
-				"src/views/*"
-			],
-			"api/*": [
-				"src/apis/*"
-			],
-			"stores/*": [
-				"src/stores/*"
-			],
-			"routers/*": [
-				"src/routers/*"
-			],
-			"utils/*": [
-				"src/utils/*"
-			],
-			"tools/*": [
-				"src/tools/*"
-			],
-			"models/*": [
-				"src/models/*"
-			],
-		},
+			"@/*": ["src/*"],
+			"components/*": ["src/components/*"],
+			"types/*": ["src/types/*"],
+			"views/*": ["src/views/*"],
+			"api/*": ["src/apis/*"],
+			"stores/*": ["src/stores/*"],
+			"routers/*": ["src/routers/*"],
+			"utils/*": ["src/utils/*"],
+			"tools/*": ["src/tools/*"],
+			"models/*": ["src/models/*"]
+		}
 	},
 	"include": [
 		"src",
 		// 导入全部的类型文件包括：
-		/** 
+		/**
 			auto-imports.d.ts
 			components.d.ts
 			typed-router.d.ts
@@ -80,12 +56,7 @@
 		"src/**/*.vue",
 		"src/**/*.js",
 		// 测试文件集
-		"tests/**/*.ts",
+		"tests/**/*.ts"
 	],
-	"exclude": [
-		"node_modules",
-		"dist",
-		"public",
-		"src/assets"
-	]
+	"exclude": ["node_modules", "dist", "public", "src/assets"]
 }

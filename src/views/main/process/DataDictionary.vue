@@ -45,7 +45,7 @@
 				<label>描述：</label>
 				<el-input type="textarea" v-model="formData.description" />
 
-                <label>日期及时间：</label>
+				<label>日期及时间：</label>
 				<el-input type="textarea" v-model="formData.datetimevalue" />
 				<el-button type="primary" @click="confirmData">确认</el-button>
 				<label>修改或查找的ID</label>
@@ -82,24 +82,23 @@ const formData = ref({
 	// description: "",
 	// datetimevalue:"",
 
-
-"name": "name",
-  "alias": "alias",
-  "sequence": "string",
-  "description": "",
-  "application": " ",
-  "distributefactor": 0,
-  "text": "string",
-  "booleanvalue": true,
-  "datetimevalue": "2000/1/1 00:00",
-  "datevalue": "2000/1/1",
-  "itemprimitivetype": "o",
-  "itemstringvaluetype": "s",
-  "itemtype": "o",
-  "numbervalue": 0,
-  "timevalue": "00:00",
-  "category": " ",
-  "data": "string"
+	name: "name",
+	alias: "alias",
+	sequence: "string",
+	description: "",
+	application: " ",
+	distributefactor: 0,
+	text: "string",
+	booleanvalue: true,
+	datetimevalue: "2000/1/1 00:00",
+	datevalue: "2000/1/1",
+	itemprimitivetype: "o",
+	itemstringvaluetype: "s",
+	itemtype: "o",
+	numbervalue: 0,
+	timevalue: "00:00",
+	category: " ",
+	data: "string",
 });
 
 const activeTab = ref("properties");
@@ -172,7 +171,7 @@ const deleteDataConfig = async (formId) => {
 
 const fetchDataConfigDetail = async (formId) => {
 	await getDataConfigDetailApi(
-		{dataid:formId},
+		{ dataid: formId },
 		(resData) => {
 			console.log("数据配置详情获取成功:", resData);
 		},
@@ -183,7 +182,7 @@ const fetchDataConfigDetail = async (formId) => {
 };
 const fetchDataConfigList = async (formId) => {
 	await getDataConfigListApi(
-		{pageIndex: 1, pageSize: 5, appid:formId},
+		{ pageIndex: 1, pageSize: 5, appid: formId },
 		(resData) => {
 			dataList.value = resData; // 将返回的数据赋值给 dataList
 			console.log("数据配置列表获取成功:", resData);

@@ -342,8 +342,9 @@ const handleProps = (num) => {
 						}}@U
 					</div>
 					<div style="height: 30px; color: rgb(102, 102, 102); line-height: 30px; font-size: 14px; text-align: center">
-						此组织为第<span>{{ ArchitectureValue.FormDataChildValue.xlevel }}</span
-						>层级，层级名为：{{ ArchitectureValue.FatherNodeTitle + "/" + ArchitectureValue.titleMessage }}
+						此组织为第<span>{{ ArchitectureValue.FormDataChildValue.xlevel }}</span>层级，层级名为：{{
+							ArchitectureValue.FatherNodeTitle + "/" + ArchitectureValue.titleMessage
+						}}
 					</div>
 					<div style="height: 30px; color: rgb(102, 102, 102); line-height: 30px; font-size: 14px; text-align: center">
 						组织创建于2021-07-20 16:17:15，最后修改于：2024-10-17 05:00:22

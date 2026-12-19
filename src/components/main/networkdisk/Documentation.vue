@@ -1,7 +1,8 @@
 <template>
 	<div class="header-con">
 		<div class="header-left" v-if="!selectChangeHeader">
-			<el-upload ref="uploadRef"
+			<el-upload
+				ref="uploadRef"
 				action="/api/companynetdisk/myfile-upload"
 				class="upload-demo"
 				:on-preview="handlePreview"
@@ -10,7 +11,8 @@
 				:on-success="handleSuccess"
 				:on-error="handleError"
 				v-model:file-list="fileList"
-				:headers="headers">
+				:headers="headers"
+			>
 				<template #trigger>
 					<el-button type="primary" style="margin-left: 10px; margin-top: 12px; height: 40px">
 						<el-icon :size="25" style="padding-right: 5px"><MostlyCloudy /></el-icon>
@@ -199,7 +201,6 @@ const selectChange = () => {
 	selectChangeHeader.value = !selectChangeHeader.value;
 };
 const multipleTableRef = ref<InstanceType<typeof ElTable>>();
-
 </script>
 
 <style lang="scss" scoped>

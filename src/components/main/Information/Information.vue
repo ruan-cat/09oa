@@ -121,7 +121,7 @@ const deleteTask = async (task) => {
 		{ xid: task.xid },
 		() => {
 			// 确保 API 删除成功后，再移除任务
-			 tasks.value.splice(taskIndex, 1);
+			tasks.value.splice(taskIndex, 1);
 			console.log(`消息 ID ${task.xid} 已成功删除`);
 		},
 		() => {

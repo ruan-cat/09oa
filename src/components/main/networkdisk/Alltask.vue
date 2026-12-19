@@ -138,7 +138,7 @@ import {
 	modifyfileattachment,
 	myfileDownload,
 	companynetdiskfolderquery,
-	modifyfilefolder
+	modifyfilefolder,
 } from "@/apis/networkdisk/index.js";
 import { ElIcon, ElMessage, ElTable, ElMessageBox, ElUpload } from "element-plus";
 import {
