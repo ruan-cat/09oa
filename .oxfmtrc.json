@@ -14,11 +14,11 @@
 		"**/node_modules/**",
 		"**/coverage/**",
 		"**/.vite/**",
-		"auto-imports.d.ts",
-		"typed-router.d.ts",
-		"components.d.ts",
-		"components-instance.d.ts",
-		"components-*.ts"
+		"**/auto-imports.d.ts",
+		"**/typed-router.d.ts",
+		"**/components.d.ts",
+		"**/components-instance.d.ts",
+		"**/components-*.ts"
 	],
 	"insertFinalNewline": true,
 	"overrides": [
